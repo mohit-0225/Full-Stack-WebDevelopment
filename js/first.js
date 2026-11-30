@@ -291,15 +291,12 @@
 // console.log(arr1)
 // console.log(arr1.length)
 
-
 // ------------------
-// IMP - 24-11-2026 
+// IMP - 24-11-2026
 // ------------------
-
 
 //  veard part of array in js only
 // ---------------------------------
-
 
 // let arr1 = [100]
 
@@ -310,12 +307,11 @@
 
 // console.log(false == " ") // true
 // console.log([] == " ") //object empty - null
-// console.log(0 == " ") 
-// console.log([] == 0 ) 
+// console.log(0 == " ")
+// console.log([] == 0 )
 // console.log([] == false )
 
-
-// console.log( 0 == "0" ) 
+// console.log( 0 == "0" )
 // console.log([] == 0 )
 
 // console.log([] == "0" )
@@ -327,7 +323,7 @@
 // let arr1 = [0];
 
 // console.log(arr1[0] == " ")
-// console.log(0 == " ") 
+// console.log(0 == " ")
 
 // console.log(arr1[0] === " ")
 // console.log(arr1[0] === " ")
@@ -336,7 +332,6 @@
 // splice
 // ----------------------------------------
 // The splice() method of Array instances changes the contents of an array by removing or replacing existing elements and/or adding new elements in place.
-
 
 // splice(start)
 // splice(start, deleteCount)
@@ -384,13 +379,10 @@
 // let arr1 = [...arr];
 // let arr2 = [...arr];
 
-
-
 // console.log(`--------Befor-----------`)
 // console.log(`OGArray : ${arr}`)
 // console.log(`Array 1 : ${arr1}`)
 // console.log(`Array 2 : ${arr2}`)
-
 
 // arr1.pop();
 // arr1.pop();
@@ -402,8 +394,6 @@
 // console.log(`OGArray : ${arr}`)
 // console.log(`Array 1 : ${arr1}`)
 // console.log(`Array 2 : ${arr2}`)
-
-
 
 //  from mdn self study
 
@@ -425,7 +415,6 @@
 //   function
 // ---------------
 
-
 // function  mens busness Logic
 
 // from ES 13 there are following type of function in js
@@ -440,7 +429,6 @@
 // 7.constructor function
 // IIFE - (Immediately Invoked Function Expression)
 
-
 // ---------------
 // named function
 // ---------------
@@ -448,12 +436,12 @@
 //  function with tha particuler name called as named function
 //  there two things in function - 1. function definition  2. function calling
 
-// function functionName(parameter1, parameter2, parameter3) 
+// function functionName(parameter1, parameter2, parameter3)
 //   {
 //     // bussness logic
-      //  return value
+//  return value
 //   }
-// 
+//
 
 // ---------- function calling ---------------
 
@@ -514,7 +502,7 @@
 // function funcOne(arg,arg2,arg3)
 // {
 //       console.log(`${arg} -  ${arg2} - ${arg3}`)
-  
+
 // }
 // funcOne("react", "node js", "vue")
 // funcOne("react", "node js")
@@ -530,9 +518,7 @@
 // }
 // funcTwo()
 
-
 // -----------------------------------------------
-
 
 // let funcTwo = function()
 // {
@@ -545,9 +531,9 @@
 //       console.log(`function  one called....`)
 //       return xyz;
 // }
-// console.log(funcOne(funcTwo)) 
-// console.log(funcOne(funcTwo)()) 
-// console.log(funcOne(funcTwo())) 
+// console.log(funcOne(funcTwo))
+// console.log(funcOne(funcTwo)())
+// console.log(funcOne(funcTwo()))
 
 // function dosquare(x)
 // {
@@ -560,8 +546,31 @@
 // function doSum(a,b)
 // {
 //       return a + b;
-// }     
+// }
 // console.log(doSum(dosquare(10), doCube(5)))
 
+//------------------------------
+// 30-10-2026
+//------------------------------
+
+// console.log(() => {}); // function without name called as anonymous function
 
 
+// function myFunc(arg)
+// {
+//       // console.log(arg());
+//       return arg;
+// }
+// // myFunc(() => {})
+// console.log(myFunc(() => {return "Hello, I am anonymous function"})) 
+
+
+function func1(arg)
+{
+      return arg;
+}
+function func(arg)
+{
+      return func1(arg);
+}
+console.log(func(()=>{return "hello"})())
