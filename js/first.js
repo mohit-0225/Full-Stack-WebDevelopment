@@ -550,7 +550,7 @@
 // console.log(doSum(dosquare(10), doCube(5)))
 
 //------------------------------
-// 30-10-2026
+// 30-11-2026
 //------------------------------
 
 // console.log(() => {}); // function without name called as anonymous function
