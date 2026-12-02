@@ -326,7 +326,7 @@
 // console.log(0 == " ")
 
 // console.log(arr1[0] === " ")
-// console.log(arr1[0] === " ")
+
 
 // ----------------------------------------
 // splice
@@ -349,6 +349,7 @@
 // console.log(arr1);
 // arr1.splice(5)
 // arr1.splice(8)
+// console.log(arr1);
 // arr1.splice(2)
 // arr1.splice(-3)
 // arr1.splice(-8)
@@ -372,17 +373,30 @@
 
 // The slice() method of Array instances returns a shallow copy of a portion of an array into a new array object selected from start to end (end not included) where start and end represent the index of items in that array. The original array will not be modified.
 
+
+// slice()
+// slice(start)
+// slice(start, end)
+
+
 // let arr = [10,  20,  30,  40,  50,  60,  70,  80,  90,  100];
 
+//Deep Copy
 // // let arr1 = arr;  ///aliasing --
 // // let arr2 = arr;
+
+//Shallow Copy
 // let arr1 = [...arr];
 // let arr2 = [...arr];
+
+// let arr1 = arr.slice() 
+// let arr2 = arr.slice() 
 
 // console.log(`--------Befor-----------`)
 // console.log(`OGArray : ${arr}`)
 // console.log(`Array 1 : ${arr1}`)
 // console.log(`Array 2 : ${arr2}`)
+
 
 // arr1.pop();
 // arr1.pop();
@@ -394,6 +408,21 @@
 // console.log(`OGArray : ${arr}`)
 // console.log(`Array 1 : ${arr1}`)
 // console.log(`Array 2 : ${arr2}`)
+
+//  0   1   2   3   4   5   6   7   8   9
+//  10  20  30  40  50  60  70  80  90  100
+//  -10 -9  -8  -7  -6  -5  -4  -3  -2  -1
+
+let arr = [10,  20,  30,  40,  50,  60,  70,  80,  90,  100];
+
+// let arr1 = [];
+// console.log(`OGArray : ${arr}`)
+// arr1  = arr.slice(2)
+// arr1  = arr.slice(5)
+// arr1  = arr.slice(2,8) // end is not included in slice
+// arr1  = arr.slice(2,-2)
+// arr1  = arr.slice(-7,7)
+// console.log(`Array 1 : ${arr1}`)
 
 //  from mdn self study
 
@@ -531,8 +560,10 @@
 //       console.log(`function  one called....`)
 //       return xyz;
 // }
-// console.log(funcOne(funcTwo))
 // console.log(funcOne(funcTwo)())
+
+
+// console.log(funcOne(funcTwo))
 // console.log(funcOne(funcTwo()))
 
 // function dosquare(x)
@@ -565,12 +596,14 @@
 // console.log(myFunc(() => {return "Hello, I am anonymous function"})) 
 
 
-function func1(arg)
-{
-      return arg;
-}
-function func(arg)
-{
-      return func1(arg);
-}
-console.log(func(()=>{return "hello"})())
+// function func1(arg)
+// {
+//       return arg;
+// }
+// function func(arg)
+// {
+//       return func1(arg);
+// }
+// console.log(func(()=>{return "hello"})())
+
+

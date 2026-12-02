@@ -15,7 +15,7 @@
 // let x=10,y=20,z;
 // console.log(`z=${x+y}`)
 
-let array=[1,2,'three',4,'five','six',7,8,'nine',10]
+// let array=[1,2,'three',4,'five','six',7,8,'nine',10]
 
 // console.log( typeof array[0])
 // console.log( typeof array[2])
@@ -42,3 +42,23 @@ let array=[1,2,'three',4,'five','six',7,8,'nine',10]
 // console.log(array.length)
 
 
+// let arr1 = [100]
+
+// console.log(typeof([]));
+// console.log(typeof(" "));
+
+// console.log(arr1);
+
+// console.log(false == " ") // true
+// console.log([] == " ") //object empty - null
+// console.log(0 == " ")
+// console.log([] == 0 )
+// console.log([] == false )
+// console.log( false == " " ) // true
+
+// console.log( 0 == "0" )
+// console.log([] == 0 )
+
+// console.log([] == "0" )
+
+//
