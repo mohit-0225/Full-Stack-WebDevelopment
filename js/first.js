@@ -445,8 +445,8 @@
 // from ES 13 there are following type of function in js
 
 // 1. named function
-// 2. anonymous function
-// 3. rest parameter  in function
+// 2. * anonymous function
+// 3. * rest parameter  in function ( arrow function)
 // 4. default parameter in function
 // 5. optional parameter in function
 // ----- advanced function------------
@@ -658,7 +658,7 @@
 // func("one",2,3.0)
 
 // ----------------------------------------------------
-//       IIFE- Immediately Invoked Function Expression
+//    IIFE- Immediately Invoked Function Expression
 // ----------------------------------------------------
 
 //ES9
@@ -666,3 +666,89 @@
 // ((arg1, arg2) => {
 //   console.log(arg1, arg2);
 // })("hello");
+
+//------------------------------
+// 03-12-2026 most important
+//------------------------------
+
+
+// callback function - A callback function is a function that is 
+//                     passed as an argument to another function
+//                     and is executed after some operation has been completed.
+
+// ---------------------------------------------
+
+
+// ----------------
+//  callback hell 
+// ----------------
+
+
+// Synchronous Code Example
+// -----------------------------
+// console.log(" I ");
+
+// console.log(" eat ");
+
+// console.log(" Ice Cream ");
+
+// Asynchronous Code Example
+// console.log("I");
+
+// // This will be shown after 2 seconds
+
+// setTimeout(()=>{
+//   console.log("eat");
+// },2000)
+
+// console.log("Ice Cream")
+// -----------
+
+// let stocks = {
+//   Fruits: ["strawberry", "grapes", "banana", "apple"],
+//   liquid: ["water", "ice"],
+//   holder: ["cone", "cup", "stick"],
+//   toppings: ["chocolate", "peanuts"],
+// };
+
+// let order = (call_production) =>{
+//     console.log("Order placed. Please call production")
+//     call_production();
+// };
+
+// let production = () =>{
+//     console.log("Production has started")
+// };
+
+// order(production);
+
+// let order = (fruit_name, call_production) => {
+//   setTimeout(function () {
+//     console.log(`${stocks.Fruits[fruit_name]} was selected`);
+//     call_production();
+//   }, 2000);
+// };
+// let production = () => {
+//   setTimeout(() => {
+//     console.log("production has started");
+//     setTimeout(() => {
+//       console.log("Fruits chopped...");
+//       setTimeout(() => {
+//         console.log("Add Water and ICE...");
+//         setTimeout(() => {
+//           console.log("Start the machine");
+//           setTimeout(() => {
+//             console.log(`Ice cream placed on ${stocks.holder[1]}`);
+//             setTimeout(() => {
+//               console.log(`${stocks.toppings[0]} as toppings`);
+//               setTimeout(() => {
+//                 console.log("Enjoy!.. ICE - Creame");
+//               }, 1000);
+//             }, 1000);
+//           }, 2000);
+//         }, 1000);
+//       }, 1000);
+//     }, 2000);
+//   }, 0);
+// };
+// order(0, production);
