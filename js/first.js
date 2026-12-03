@@ -327,7 +327,6 @@
 
 // console.log(arr1[0] === " ")
 
-
 // ----------------------------------------
 // splice
 // ----------------------------------------
@@ -373,11 +372,9 @@
 
 // The slice() method of Array instances returns a shallow copy of a portion of an array into a new array object selected from start to end (end not included) where start and end represent the index of items in that array. The original array will not be modified.
 
-
 // slice()
 // slice(start)
 // slice(start, end)
-
 
 // let arr = [10,  20,  30,  40,  50,  60,  70,  80,  90,  100];
 
@@ -389,14 +386,13 @@
 // let arr1 = [...arr];
 // let arr2 = [...arr];
 
-// let arr1 = arr.slice() 
-// let arr2 = arr.slice() 
+// let arr1 = arr.slice()
+// let arr2 = arr.slice()
 
 // console.log(`--------Befor-----------`)
 // console.log(`OGArray : ${arr}`)
 // console.log(`Array 1 : ${arr1}`)
 // console.log(`Array 2 : ${arr2}`)
-
 
 // arr1.pop();
 // arr1.pop();
@@ -562,7 +558,6 @@
 // }
 // console.log(funcOne(funcTwo)())
 
-
 // console.log(funcOne(funcTwo))
 // console.log(funcOne(funcTwo()))
 
@@ -586,15 +581,13 @@
 
 // console.log(() => {}); // function without name called as anonymous function
 
-
 // function myFunc(arg)
 // {
 //       // console.log(arg());
 //       return arg;
 // }
 // // myFunc(() => {})
-// console.log(myFunc(() => {return "Hello, I am anonymous function"})) 
-
+// console.log(myFunc(() => {return "Hello, I am anonymous function"}))
 
 // function func1(arg)
 // {
@@ -606,4 +599,70 @@
 // }
 // console.log(func(()=>{return "hello"})())
 
+//------------------------------
+// 02-12-2026
+//------------------------------
 
+// arrow function - arrow function is a new feature of ES6. It is a short syntax for writing function expressions. Arrow functions are anonymous and change the way this binds in functions.
+
+// syntax of arrow function
+
+// let functionName = (parameter1, parameter2, parameter3) => {
+//     // function body
+//     return value;
+// }
+
+// let dosquare = (a) => a * a;
+// console.log(dosquare(10)); // 100
+
+// let dosum = (a, b) => a + b;
+// console.log(dosum(10, 20));
+
+// --------------------------------------
+
+// let func1 = () =>{
+//     return () =>{
+//         return () => {
+//             return "Hello, I am arrow function"
+//         }
+//     }
+// }
+// console.log(func1()()())
+
+// ---------------------------------------
+//        default paramiter function
+// ---------------------------------------
+
+// when u dont pass value at tha time of call it automatically get defult paramiter that you declate at tha time of create
+
+// function func(arg1,arg2 ="rohit")
+// {
+//     console.log(arg1,arg2)
+// }
+// func("mohit");
+
+// ---------------------------------------
+//        rest paramiter function
+// ---------------------------------------
+
+// hold/store more then one value in single argument
+
+// ... called as spread operator
+// ** imp - only one sprade opreter can use per function
+// ** imp - A rest parameter must be last in a parameter list.
+
+// function func(...arg)
+// {
+//     console.log(arg)
+// }
+// func("one",2,3.0)
+
+// ----------------------------------------------------
+//       IIFE- Immediately Invoked Function Expression
+// ----------------------------------------------------
+
+//ES9
+
+// ((arg1, arg2) => {
+//   console.log(arg1, arg2);
+// })("hello");
