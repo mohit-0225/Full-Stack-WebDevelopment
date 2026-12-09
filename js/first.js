@@ -755,17 +755,16 @@
 
 // -----------------------------------------------
 
-// -------------------------------
-//             Promise
-// -------------------------------
+// --------------------
+// 08-12-2026 promise
+// --------------------
 
-// let myPromise = new Promise((resolve,reject)=>{});
-// console.log(myPromise) // pending
-// console.log( typeof myPromise) //object
+// let myPromise =  new Promise((res,rej)=>{
 
-//simple example of promise
+// });
+// console.log(myPromise);
 
-// let prom = new Promise((resolve, reject) => {
+// //let prom = new Promise((resolve, reject) => {
 //   let num= 10 + 100;
 //   if (num === 20) {
 //     resolve("This resolve should come in the then block");
@@ -777,12 +776,63 @@
 //   .then((msg) => console.log("then block -->", msg))
 //   .catch((msg) => console.log("catch block -->", msg));
 
+// ----------------------------------------------------------------------------
 
-// -------------------------------------------------------------------------
+// let is_shop_open = false;
+
+// let order = ( time, work ) => {
+//   return new Promise( ( resolve, reject )=>{
+//     if( is_shop_open ){
+//       resolve( )
+//     }
+//     else{
+//       reject( console.log("Our shop is closed") )
+//     }
+//   })
+// }
+
+// let order = (time, work) => {
+//   return new Promise((resolve, reject) => {
+//     if (is_shop_open) {
+//       setTimeout(() => {
+//         resolve(work());
+//       }, time);
+//     } else {
+//       reject(console.log("Our shop is closed"));
+//     }
+//   });
+// };
+// order(2000, () => console.log(`${stocks.Fruits[0]} was selected`))
+// .then(() => {
+//   return order(0, () => console.log("production has started"));
+// })
+// // step 3
+// .then(()=>{
+//   return order(2000, ()=>console.log("Fruit has been chopped"))
+// })
+// // step 4
+// .then(()=>{
+//   return order(1000, ()=>console.log(`${stocks.liquid[0]} and ${stocks.liquid[1]} added`))
+// })
+// .then(()=>{
+//   return order(1000, ()=>console.log("start the machine"))
+// })
+// // step 7
+// .then(()=>{
+//   return order(3000, ()=>console.log(`${stocks.toppings[0]} as toppings`))
+// })
+// // Step 8
+// .then(()=>{
+//   return order(2000, ()=>console.log("Serve Ice Cream"))
+// })
+// .catch(()=>{
+//   console.log("Customer left")
+// })
+// .finally(()=>{
+//   console.log("end of day")
+// })
 
 
-
-// 
 
 
 // let prom = new Promise((resolve, reject) => {
@@ -793,10 +843,57 @@
 //     reject("This reject should come in the catch block");
 //   }
 // });
+
 // prom
 //   .then((msg) => console.log("then block -->", msg))
 //   .catch((msg) => console.log("catch block -->", msg));
 
 
-// ----------------------------------------------------------------------------------
+// async function test()
+// {
+//   return "myPromise";
+// }
+// // console.log(test())
+// test().then
 
+// function myTest()
+// {
+//   return new Promise((resolve)=>{
+//     setTimeout(()=>{
+//       resolve("mytest func. promise resolve")
+//     },1000)
+//   })
+// }
+// async function test()
+// {
+//   console.log("start...")
+//   let newTets = await myTest()
+//   console.log(newTets)
+// }
+// // console.log(test())
+// test()
+
+
+
+
+
+
+// async function kitchen(){
+//    try{
+
+// // time taken to perform this 1 task
+//      await time(2000)
+//      console.log(`${stocks.Fruits[0]} was selected`)
+//    }
+
+//    catch(error){
+//      console.log("Customer left", error)
+//    }
+
+//    finally{
+//       console.log("Day ended, shop closed")
+//     }
+// }
+
+// // Trigger
+// kitchen();
