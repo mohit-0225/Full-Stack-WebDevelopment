@@ -759,6 +759,8 @@
 // 08-12-2026 promise
 // --------------------
 
+// tutorial link https://www.freecodecamp.org/news/javascript-async-await-tutorial-learn-callbacks-promises-async-await-by-making-icecream/
+
 // let myPromise =  new Promise((res,rej)=>{
 
 // });
@@ -897,3 +899,87 @@
 
 // // Trigger
 // kitchen();
+
+// -----------------------------------------------------------------------
+
+// ---------------------------------
+//      map reduce filter
+// ---------------------------------
+
+//----------------------------------
+        // for
+        // for..of - work on array only and ingnore tha key valiuie pare in tha array like a['a'] = 100
+        //  for.. in - work on array and object both and it give tha key value pair in tha array and object.
+        // forEach - work on array only and ingnore tha key valiuie pare in tha array like a['a'] = 100 like for..of but it is a function and it is a method of array object.
+// ---------------------------------
+
+
+
+
+
+//array
+// const array = ["a", "b", "c"];
+// const array = ["a", 10,200.25, "c"];
+
+// for (let element of array) {
+//   console.log(element);
+// }
+
+// const iterable = [10, 20, 30];
+// let total=0;
+// for (let value of iterable) {
+//   total += value;
+// }
+// console.log(total);
+
+// for in
+// The JavaScript for-in loops through the enumerable properties of an object
+
+//object
+// const object = { a: 1, b: 2, c: 3 };
+
+// for (const property in object) {
+//   console.log(`${property}: ${object[property]}`);
+// }
+
+// const obj = { a: 1, b: 2, c: 3 };
+
+// for (const prop in obj) {
+//   console.log(`obj.${prop} = ${obj[prop]}`);
+// }
+
+// const array = { a: 1, b: 2, c: 3 };
+// for (let element of array) {
+//   console.log(element);
+// }
+
+
+// const obj = [10, 20, 30];
+// for (const prop in obj) {
+//   console.log(`obj.${prop} = ${obj[prop]}`);
+// }
+
+
+// let obj = [10,20,30]
+// obj['a'] = 100;
+
+// for (const prop in obj) {
+//   console.log(`obj.${prop} = ${obj[prop]}`);
+// }
+// for (const prop of obj) {
+//   console.log(`${prop}`);
+// }
+
+// ---
+
+// obj.forEach((obj)=>{
+//    console.log(obj)
+// })
+// obj.forEach((element,index)=>{
+//    console.log(`${element} - ${index}`)
+// })
+// obj.forEach((element,index,obj)=>{
+//    console.log(`${element} - ${index} - ${obj}`)
+// })
+
+// console.log(arr.length)
