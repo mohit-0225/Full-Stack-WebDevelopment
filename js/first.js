@@ -1023,14 +1023,14 @@
 // //   console.log(`acc - ${accumulator} | curr - ${currentValue}`)
 // // );
 
-// const array = [1, 2, 3, 4, 5, 6, 7, 8];
-// const initialValue = 0;
-// const sumWithInitial = array.reduce((accumulator, currentValue) => {
-//   console.log(`acc - ${accumulator} | curr - ${currentValue}`)
-//   return accumulator + currentValue;
-// }, initialValue);
+const array = [1, 2, 3, 4, 5, 6, 7, 8];
+const initialValue = 0;
+const sumWithInitial = array.reduce((accumulator, currentValue) => {
+  console.log(`acc - ${accumulator} | curr - ${currentValue}`)
+  return accumulator + currentValue;
+}, initialValue);
 
-// console.log(sumWithInitial);
+console.log(sumWithInitial);
 // // Expected output: 10
 
 // **call , **apply and bind method
