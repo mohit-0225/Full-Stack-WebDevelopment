@@ -423,16 +423,151 @@
 //  from mdn self study
 
 // at()
+// -------------
+
+// let arr =[1,22,43,56,43,12,87]
+
+// let index = 2;
+
+// console.log(`${arr.at(index)}`)
+
+// output - 43
+
+// -----------------------------------------
+
 // concat()
+// --------------
+
+// let arr=['a','b','c']
+// let arr2=['d','e','f']
+
+// console.log(arr.concat(arr2))
+
+// output - a,b,c,d,e,f
+
+// -----------------------------------------
+
 // copyWithin()
+// --------------
+
+// let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// let arr2 = arr.copyWithin(0, 5, 8);
+
+// console.log(arr2);
+
+// output - 6,7,8,4,5,6,7,8,9,10
+
+// -----------------------------------------
+
 // fill()
+// -----------
+
+// let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+// console.log(`${arr.fill('f',2,5)}`)
+
+// out put - 1,2,f,f,f,6,7,8,9,10
+//
+// -----------------------------------------
+
 // find()
+// ------------
+
+// let arr =[1,22,54,65,21,4,87]
+
+// console.log(`${arr.find((element)=>{return element > 40})}`)
+
+// first element that setisfy tha condition will be return
+
+// output - 54
+
+// -----------------------------------------
+
 // findIndex()
+// ---------------
+
+// let arr =[1,22,54,65,21,4,87]
+
+// console.log(`${arr.findIndex((element)=>{return element > 40})}`)
+
+// first  in dex number of element that setisfy tha condition will be return
+
+// output - 2
+
+// -----------------------------------------
+
 // findLastIndex()
+// -----------------
+
+// let arr =[1,22,54,65,21,4,87]
+
+// console.log(`${arr.findLastIndex((element)=>{return element > 40})}`)
+
+// return tha  index of last element that match tha condition and retuen index number of that element .
+
+// output - 3
+
+// -----------------------------------------
+
 // flat()
+// ------------
+
+// it will concate tha sub array and retun in tha new array and it will not change tha original array
+//  and in paramiter we can write how many sub array we want to cincate in tha new array
+
+// const arr1 = [0, 1, 2, [3, 4]];
+
+// console.log(arr1.flat());
+// // expected output: Array [0, 1, 2, 3, 4]
+
+// const arr2 = [0, 1, [2, [3, [4, 5]]]];
+
+// console.log(arr2.flat());// only concate first array
+// // expected output: Array [0, 1, 2, Array [3, Array [4, 5]]]
+
+// console.log(arr2.flat(2)); // only concate first 2 array
+// // expected output: Array [0, 1, 2, 3, Array [4, 5]]
+
+// console.log(arr2.flat(Infinity)); // concate all  sub array
+// // expected output: Array [0, 1, 2, 3, 4, 5]
+
+// -----------------------------------------
+
 // includes()
+// -----------
+
+// if element exist then retun true otherwish false
+
+// let arr = [1,2,3,4,5,6,7,8,9,10]
+
+// console.log(`${arr.includes(10)}`)
+
+// output- true
+
+// -----------------------------------------
+
 // indexOf()
+// --------------
+
+// retun index number of element
+
+//  let arr = [1,2,3,4,5,6,7]
+
+//  console.log(`${arr.indexOf(3)}`)
+
+//  output= 2
+// -----------------------------------------
+
 // reverse()
+// -------------
+
+//retun reverse array 
+
+// let arr=[1,2,3,4,5,6,7,8,9,10]
+
+// console.log(`${arr.reverse()}`)
+
+// output = 10,9,8,7,6,5,4,3,2,1
 
 // ---------------------------------------------
 
@@ -1023,14 +1158,14 @@
 // //   console.log(`acc - ${accumulator} | curr - ${currentValue}`)
 // // );
 
-const array = [1, 2, 3, 4, 5, 6, 7, 8];
-const initialValue = 0;
-const sumWithInitial = array.reduce((accumulator, currentValue) => {
-  console.log(`acc - ${accumulator} | curr - ${currentValue}`)
-  return accumulator + currentValue;
-}, initialValue);
+// const array = [1, 2, 3, 4, 5, 6, 7, 8];
+// const initialValue = 0;
+// const sumWithInitial = array.reduce((accumulator, currentValue) => {
+//   console.log(`acc - ${accumulator} | curr - ${currentValue}`)
+//   return accumulator + currentValue;
+// }, initialValue);
 
-console.log(sumWithInitial);
+// console.log(sumWithInitial);
 // // Expected output: 10
 
 // **call , **apply and bind method
