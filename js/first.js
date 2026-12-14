@@ -671,18 +671,15 @@
 // 03-12-2026 most important
 //------------------------------
 
-
-// callback function - A callback function is a function that is 
+// callback function - A callback function is a function that is
 //                     passed as an argument to another function
 //                     and is executed after some operation has been completed.
 
 // ---------------------------------------------
 
-
 // ----------------
-//  callback hell 
+//  callback hell
 // ----------------
-
 
 // Synchronous Code Example
 // -----------------------------
@@ -834,9 +831,6 @@
 //   console.log("end of day")
 // })
 
-
-
-
 // let prom = new Promise((resolve, reject) => {
 //   let num= 10 + 100;
 //   if (num === 20) {
@@ -849,7 +843,6 @@
 // prom
 //   .then((msg) => console.log("then block -->", msg))
 //   .catch((msg) => console.log("catch block -->", msg));
-
 
 // async function test()
 // {
@@ -874,11 +867,6 @@
 // }
 // // console.log(test())
 // test()
-
-
-
-
-
 
 // async function kitchen(){
 //    try{
@@ -907,15 +895,11 @@
 // ---------------------------------
 
 //----------------------------------
-        // for
-        // for..of - work on array only and ingnore tha key valiuie pare in tha array like a['a'] = 100
-        //  for.. in - work on array and object both and it give tha key value pair in tha array and object.
-        // forEach - work on array only and ingnore tha key valiuie pare in tha array like a['a'] = 100 like for..of but it is a function and it is a method of array object.
+// for
+// for..of - work on array only and ingnore tha key valiuie pare in tha array like a['a'] = 100
+//  for.. in - work on array and object both and it give tha key value pair in tha array and object.
+// forEach - work on array only and ingnore tha key valiuie pare in tha array like a['a'] = 100 like for..of but it is a function and it is a method of array object.
 // ---------------------------------
-
-
-
-
 
 //array
 // const array = ["a", "b", "c"];
@@ -953,12 +937,10 @@
 //   console.log(element);
 // }
 
-
 // const obj = [10, 20, 30];
 // for (const prop in obj) {
 //   console.log(`obj.${prop} = ${obj[prop]}`);
 // }
-
 
 // let obj = [10,20,30]
 // obj['a'] = 100;
@@ -970,7 +952,7 @@
 //   console.log(`${prop}`);
 // }
 
-// ---
+// ---------------------------------
 
 // obj.forEach((obj)=>{
 //    console.log(obj)
@@ -983,3 +965,72 @@
 // })
 
 // console.log(arr.length)
+
+// ------------------------------------------
+
+// --------------------
+//      Map
+// --------------------
+
+// const numbers = [1,2,3,4];
+// let dosquare =(num) =>{
+//         return num*num;
+// }
+// console.log(dosquare(5))
+
+// let newarry = numbers.map((num) => dosquare(num))
+// console.log(newarry)
+
+//------------
+
+// const array1=["1","2","3","4"]
+// console.log(array1)
+// let arraystr = array1.map((num)=>{return parseInt(num)})
+// console.log(arraystr)
+
+// --------------------
+//      filter
+// --------------------
+
+// const array = [-3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13];
+
+// function isPrime(n) {
+//   if (n < 2) {
+//     return false;
+//   }
+//   if (n % 2 === 0) {
+//     return n === 2;
+//   }
+//   for (let factor = 3; factor * factor <= n; factor += 2) {
+//     if (n % factor === 0) {
+//       return false;
+//     }
+//   }
+//   return true;
+// }
+
+// console.log(array.filter(isPrime)); // [2, 3, 5, 7, 11, 13]
+
+// --------------------
+//      reduce
+// --------------------
+
+// // 0 + 1 + 2 + 3 + 4
+// // const sumWithInitial = array.reduce(
+// //   // (accumulator, currentValue) => {console.log(`acc - ${accumulator} | curr - ${currentValue}`)}
+// //    (accumulator, currentValue) => {accumulator + currentValue},
+// //   initialValue,
+// //   console.log(`acc - ${accumulator} | curr - ${currentValue}`)
+// // );
+
+// const array = [1, 2, 3, 4, 5, 6, 7, 8];
+// const initialValue = 0;
+// const sumWithInitial = array.reduce((accumulator, currentValue) => {
+//   console.log(`acc - ${accumulator} | curr - ${currentValue}`)
+//   return accumulator + currentValue;
+// }, initialValue);
+
+// console.log(sumWithInitial);
+// // Expected output: 10
+
+// **call , **apply and bind method
