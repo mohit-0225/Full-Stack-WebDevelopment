@@ -561,7 +561,7 @@
 // reverse()
 // -------------
 
-//retun reverse array 
+//retun reverse array
 
 // let arr=[1,2,3,4,5,6,7,8,9,10]
 
@@ -1168,4 +1168,75 @@
 // console.log(sumWithInitial);
 // // Expected output: 10
 
-// **call , **apply and bind method
+// object methods =>>  **call , **apply and bind method
+
+// this
+// --------
+
+// const human = {
+//   name: "mohit",
+//   hobby: "reading",
+//   work() {
+//     console.log(`my name is ${this.name}. im profeserr...`);
+//   },
+// };
+// human.work();
+
+// -------------------------------------
+
+// call
+// ---------
+
+// let objname ={
+//     name :"krish"
+// }
+
+// const human = {
+//   name: "mohit",
+//   hobby: "reading",
+//   work(mywork) {
+//     console.log(`my name is ${this.name}. i am a ${mywork}`);
+//   },
+// };
+
+// human.work.call(objname,"cricket")
+
+// apply
+// ------------
+
+// let objname = {
+//   name: "krish",
+// };
+
+// const human = {
+//   name: "mohit",
+//   hobby: "reading",
+//   work(...mywork) {
+//     console.log(`my name is ${this.name}. i am a ${mywork}`);
+//   },
+// };
+
+// human.work.apply(objname, ["cricket"]);
+
+// ----------------------------------------------------------------
+
+// bind
+// ------
+
+// retun a new function when call 
+
+
+let objname = {
+  name: "krish",
+};
+
+const human = {
+  name: "mohit",
+  hobby: "reading",
+  work(...mywork) {
+    console.log(`my name is ${this.name}. i am a ${mywork}`);
+  },
+};
+
+let test = human.work.bind(objname, "cricket");
+test()
