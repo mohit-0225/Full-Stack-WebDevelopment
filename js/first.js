@@ -1226,17 +1226,17 @@
 // retun a new function when call 
 
 
-let objname = {
-  name: "krish",
-};
+// let objname = {
+//   name: "krish",
+// };
 
-const human = {
-  name: "mohit",
-  hobby: "reading",
-  work(...mywork) {
-    console.log(`my name is ${this.name}. i am a ${mywork}`);
-  },
-};
+// const human = {
+//   name: "mohit",
+//   hobby: "reading",
+//   work(...mywork) {
+//     console.log(`my name is ${this.name}. i am a ${mywork}`);
+//   },
+// };
 
-let test = human.work.bind(objname, "cricket");
-test()
+// let test = human.work.bind(objname, "cricket");
+// test()
