@@ -107,4 +107,46 @@ const fs = require("fs");
 
 // })
 
+// write a program to reverce number using function 
 
+// let number = 2312;
+
+// function rev(num) {
+//     let rev = 0;
+
+//     while (num > 0) {
+//         let rem = num % 10;
+//         rev = rev * 10 + rem;
+//         num = Math.floor(num / 10);
+//     }
+
+//     return rev;
+// }
+
+// let number = 55432;
+
+// let result = rev(number);
+
+// console.log("Original Number:", number);
+// console.log("Reverse Number:", result);
+
+
+// reverch string using function 
+
+function strrev(str) {
+    let rev = "";
+    // console.log(str.length)
+    for (let i = str.length - 1; i >= 0; i--) {
+        // console.log(str[i])
+        rev = rev + str[i];
+    }
+
+    if (str === rev) {
+        console.log("String is Palindrome");
+    } else {
+        console.log("String is not Palindrome");
+    }
+}
+
+strrev("madam");
+strrev("nurce");
