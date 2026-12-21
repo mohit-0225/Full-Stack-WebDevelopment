@@ -1,0 +1,16 @@
+module 
+-------
+
+ a  js file  that contain a reusable code.
+
+common js 
+------------
+
+- require // for use module in other fike  
+- module.export // create module and expoert that we can use som where
+
+-------------------------------------------------
+
+ES6
+
+- import 
