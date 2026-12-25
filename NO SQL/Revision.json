@@ -1,0 +1,20 @@
+db.office.insertMany([
+    {eno:2,ename:"rohit",jobroll:"frountend developer",eselery:40000},
+    {eno:3,ename:"ashavi",jobroll:"backend developer",eselery:50000},
+    {eno:4,ename:"rohan",jobroll:"fullsteck developer",eselery:70000},
+    {eno:5,ename:"mohan",jobroll:"devops Engineer",eselery:20000},
+    ])
+
+create collection manager 
+
+db.manager.insertOne({
+  manager_id: "MGR101",
+  name: "Rajesh Patel",
+  designation: "Senior Operations Manager",
+  salary: 85000,
+  contact: {
+    email: "rajesh.patel@office.com",
+    phone: "+91-9876543210",
+    office_ext: 204
+  }
+})
